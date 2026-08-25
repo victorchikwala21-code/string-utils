@@ -2,7 +2,7 @@
 
 A few small string helper functions.
 
-## Instalation
+## Installation
 
 ```
 npm install
